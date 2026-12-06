@@ -22,7 +22,7 @@ const SCOPES = [
 export class AuthExpiredError extends Error {}
 
 const ENV_CLIENT_ID = (import.meta.env.VITE_SPOTIFY_CLIENT_ID || '').trim();
-const ENV_REDIRECT_URI = (import.meta.env.VITE_REDIRECT_URI || '').trim();
+const ENV_REDIRECT_URI = import.meta.env.DEV ? (import.meta.env.VITE_REDIRECT_URI || '').trim() : '';
 
 export const getClientId = (): string =>
     localStorage.getItem(KEYS.clientId) || ENV_CLIENT_ID;

@@ -1,3 +1,4 @@
+import {PLACEHOLDER_ART} from "../state/types.tsx";
 ﻿import {spotifyApi, STAGED_PLAYLIST_NAME} from "../network/api.ts";
 import {createEffect, createSignal, For, onCleanup, onMount} from 'solid-js';
 import {constructPlaylist, type Playlist} from "../state/types.tsx";
@@ -20,7 +21,7 @@ function buildLikedSongsPseudoPlaylist(totalTracks: number): Playlist {
         itemCount: totalTracks,
         owner: 'me',
         collaborative: false,
-        artworkUrl: '/placeholderAlbum.png',
+        artworkUrl: PLACEHOLDER_ART,
         snapshotId: null,
     };
 }
@@ -35,8 +36,8 @@ function PlaylistItem(props: { item: Playlist; onSelect?: (pl: Playlist) => void
                 props.onSelect?.(props.item);
             }}
         >
-            <img class={"playlist-item-art"} src={props.item.artworkUrl || '/placeholderAlbum.png'}
-                 alt={"broken ass image"}></img>
+            <img class={"playlist-item-art"} src={props.item.artworkUrl || PLACEHOLDER_ART}
+                 alt={"broken image"}></img>
             <div class={'playlist-track-text'}>
                 <p>{props.item.name}</p>
                 <p>{props.item.itemCount === UNKNOWN_COUNT ? '…' : props.item.itemCount} tracks - {props.item.owner}</p>

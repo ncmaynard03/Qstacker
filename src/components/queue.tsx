@@ -1,3 +1,4 @@
+import {PLACEHOLDER_ART} from "../state/types.tsx";
 ﻿import {createSignal, For, onCleanup, onMount} from 'solid-js';
 import type {Track} from "../state/types.tsx";
 import "../styling/queue.css";
@@ -8,8 +9,8 @@ import {startPoller} from "../state/poll.ts";
 function QueueTrack(props: { track: Track }) {
     return (
         <div class={"queue-track-container"}>
-            <img class={"queue-item-art"} src={props.track.artworkUrlLo || '/placeholderAlbum.png'}
-                 alt={"broken ass image"}></img>
+            <img class={"queue-item-art"} src={props.track.artworkUrlLo || PLACEHOLDER_ART}
+                 alt={"broken image"}></img>
             <div class={'queue-track-text'}>
                 <p>{props.track.name}</p>
                 <p>{props.track.artistNames.join(', ')} - {props.track.albumName}</p>

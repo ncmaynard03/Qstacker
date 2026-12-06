@@ -1,3 +1,4 @@
+import {PLACEHOLDER_ART} from "../state/types.tsx";
 ﻿import {createEffect, createSignal, For, onCleanup, Show} from "solid-js";
 import {describeGroup, staging, type DropTarget} from "../state/staging.ts";
 import "../styling/staged-groups.css";
@@ -274,7 +275,7 @@ export default function StagedGroups() {
                                         >
                                             <SvgIcon name="drag"/>
                                         </span>
-                                        <img class="staged-art" src={t.artworkUrlLo || '/placeholderAlbum.png'} alt=""/>
+                                        <img class="staged-art" src={t.artworkUrlLo || PLACEHOLDER_ART} alt=""/>
                                         <div class="staged-text">
                                             <p>{t.name}</p>
                                             <p class="staged-sub">{t.artistNames.join(', ')} - {t.albumName}</p>

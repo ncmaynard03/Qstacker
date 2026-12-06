@@ -114,3 +114,4 @@ export function constructPlaylist(obj: unknown): Playlist {
         snapshotId: item.snapshot_id
     }
 }
+export const PLACEHOLDER_ART = `${import.meta.env.BASE_URL}placeholderAlbum.png`;

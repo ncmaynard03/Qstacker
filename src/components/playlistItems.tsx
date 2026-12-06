@@ -1,3 +1,4 @@
+import {PLACEHOLDER_ART} from "../state/types.tsx";
 ﻿import {For, Show} from "solid-js";
 import {state, type SortMode} from "../state/state.ts";
 import {library} from "../state/library.ts";
@@ -18,7 +19,7 @@ const SORT_OPTIONS: { value: SortMode; label: string }[] = [
 function TrackRow(props: { track: Track }) {
     return (
         <div class="item-row">
-            <img class="item-art" src={props.track.artworkUrlLo || '/placeholderAlbum.png'} alt=""/>
+            <img class="item-art" src={props.track.artworkUrlLo || PLACEHOLDER_ART} alt=""/>
             <div class="item-text">
                 <p class="item-title">{props.track.name}</p>
                 <p class="item-sub">{props.track.artistNames.join(', ')} - {props.track.albumName}</p>

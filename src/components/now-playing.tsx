@@ -1,3 +1,4 @@
+import {PLACEHOLDER_ART} from "../state/types.tsx";
 ﻿import {createEffect, createSignal, on, onCleanup, onMount} from 'solid-js';
 import {spotifyApi} from "../network/api.ts";
 import {runAction} from "../network/guard.ts";
@@ -261,7 +262,7 @@ export default function NowPlaying() {
                     }
                 }}
             >
-                <img class="album-art" src={artworkLink() ?? '/placeholderAlbum.png'} alt={"broken ass image"}/>
+                <img class="album-art" src={artworkLink() ?? PLACEHOLDER_ART} alt={"broken image"}/>
                 <div class={"now-playing-text"}>
                     <p>{currentTrack() ?? "who knows bruh"}</p>
                     <p>{currentAlbum() ?? "hmmm..."} - {currentArtists() ?? "¯\\_(ツ)_/¯"}</p>

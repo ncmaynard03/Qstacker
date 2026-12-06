@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="64mm"
+   height="64mm"
+   viewBox="0 0 64 64"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="icon.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm">
+    <inkscape:page
+       x="0"
+       y="0"
+       width="64"
+       height="64"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1" />
+  <g
+     id="layer1">
+    <text
+       xml:space="preserve"
+       style="font-weight:bold;font-size:74.1777px;line-height:618.148px;font-family:Constantia;-inkscape-font-specification:'Constantia, Bold';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;stroke-width:0.309073"
+       x="-2.9700055"
+       y="58.786072"
+       id="text6"><tspan
+         id="tspan6"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:74.1777px;line-height:618.148px;font-family:Castellar;-inkscape-font-specification:'Castellar, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;stroke-width:0.309073"
+         x="-2.9700055"
+         y="58.786072">Q</tspan></text>
+    <path
+       style="fill:#000000;stroke-width:0.264583"
+       d="M 28.43716,7.2366964 28.233309,5.4530037 20.436023,6.4722565 11.72141,10.651194 5.402041,17.633077 1.3250289,25.124587 1.019253,37.202734 l 4.3318253,9.530016 7.3895847,7.13477 7.89921,3.669313 7.848248,0.866365 -0.356738,-1.172141 -9.173277,-2.293321 -9.326165,-9.580978 -2.5990952,-16.613822 2.2423565,-7.185735 5.0453027,-8.969426 7.69536,-4.1789376 z"
+       id="path6" />
+    <path
+       style="fill:#000000;stroke-width:0.264583"
+       d="m 29.915074,7.2366964 0.203851,-1.7836927 7.797286,1.0192528 8.714613,4.1789375 6.319369,6.981883 4.077012,7.49151 0.305776,12.078147 -4.331825,9.530016 -7.389585,7.13477 -7.89921,3.669313 -7.848248,0.866365 0.356738,-1.172141 9.173277,-2.293321 9.326165,-9.580978 2.599095,-16.613822 -2.242356,-7.185735 -5.045303,-8.969426 -7.69536,-4.1789376 z"
+       id="path7" />
+    <path
+       style="fill:#000000;stroke-width:0.264583"
+       d="m 19.493213,50.096286 8.026618,-3.312574 10.906008,1.426956 7.644397,3.975087 6.52322,2.344282 9.173276,-1.732732 -0.254812,1.630807 -2.828427,2.522651 -5.17271,1.503397 -9.886755,-1.73273 -3.032278,-2.165914 -5.070782,-0.993769 -8.740095,-3.414499 -5.045303,0.280295 z"
+       id="path8" />
+    <text
+       xml:space="preserve"
+       style="font-weight:bold;font-size:41.725px;line-height:10;font-family:Constantia;-inkscape-font-specification:'Constantia, Bold';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;stroke-width:0.785722"
+       x="16.370117"
+       y="45.46265"
+       id="text1"><tspan
+         id="tspan1"
+         style="fill:#000000;stroke-width:0.785722"
+         x="16.370117"
+         y="45.46265">Ξ</tspan></text>
+  </g>
+</svg>

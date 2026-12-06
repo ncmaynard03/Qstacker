@@ -1,0 +1,88 @@
+﻿.items-view {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.items-header {
+    flex: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+}
+
+.items-empty {
+    padding: 8px 16px;
+    font-size: 14px;
+}
+
+.items-search {
+    flex: 1 1 120px;
+    min-width: 0;
+    padding: 4px 8px;
+}
+
+.items-count {
+    flex: none;
+    font-size: 12px;
+    white-space: nowrap;
+    color: var(--muted);
+}
+
+.items-empty {
+    padding: 8px 16px;
+}
+
+.items-list {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+}
+
+.item-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 4px 16px;
+}
+
+.item-art {
+    width: 32px;
+    height: 32px;
+    border-radius: 4px;
+    flex-shrink: 0;
+}
+
+.item-text {
+    flex: 1;
+    min-width: 0;
+    text-align: left;
+}
+
+.item-text p {
+    font-size: 13px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.item-sub {
+    color: var(--muted);
+}
+
+.add-button {
+    flex-shrink: 0;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 12px;
+    color: inherit;
+    opacity: 0.5;
+}
+
+.add-button:hover {
+    opacity: 1;
+    color: var(--accent);
+}

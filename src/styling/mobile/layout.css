@@ -1,0 +1,13 @@
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 850px) {
+    .banner {
+        padding: 8px 12px;
+    }
+
+    button {
+        min-height: 36px;
+    }
+}

@@ -1,0 +1,27 @@
+@media (max-width: 850px) {
+    .settings,
+    .setup {
+        padding: 16px 16px 32px;
+    }
+
+    .settings-card h1,
+    .setup-card h1 {
+        font-size: 26px;
+    }
+
+    .setup-uri {
+        flex-wrap: wrap;
+    }
+
+    .setup-uri code {
+        flex-basis: 100%;
+    }
+
+    .setup-form input[type="text"],
+    select,
+    input[type="text"],
+    input[type="number"],
+    input[type="search"] {
+        font-size: 16px;
+    }
+}

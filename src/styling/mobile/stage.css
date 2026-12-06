@@ -1,0 +1,101 @@
+@media (max-width: 850px) {
+    .staged-view .section-header {
+        padding-top: 12px;
+    }
+
+    .staged-actions {
+        padding: 0 12px 8px;
+    }
+
+    .staged-actions .primary {
+        min-height: 44px;
+    }
+
+    .staged-groups-wrap {
+        padding: 0 8px;
+    }
+
+    .staged-toolbar button {
+        min-height: 44px;
+        min-width: 44px;
+    }
+
+    .staged-groups {
+        padding-bottom: 12px;
+    }
+
+    .staged-group-header {
+        gap: 2px;
+        padding: 0 0 0 2px;
+    }
+
+    .staged-group-header .group-fold {
+        display: none;
+    }
+
+    .staged-group-header .group-more {
+        display: block;
+        font-size: 20px;
+        letter-spacing: 1px;
+    }
+
+    .staged-group-header > button {
+        min-width: 44px;
+        min-height: 44px;
+    }
+
+    .staged-track {
+        min-height: 52px;
+    }
+
+    .staged-art {
+        width: 40px;
+        height: 40px;
+    }
+
+    .staged-remove,
+    .row-action {
+        width: 44px;
+        min-height: 44px;
+        opacity: 0.7;
+    }
+
+    .drag-grip {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        min-height: 44px;
+        padding: 0;
+    }
+
+    .staged-group.splitting .staged-track {
+        flex-wrap: wrap;
+    }
+
+    .staged-group.splitting .split-line {
+        position: relative;
+        bottom: auto;
+        flex-basis: 100%;
+        height: 44px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .staged-group.splitting .split-line::before {
+        content: 'Split here';
+        position: relative;
+        z-index: 1;
+        padding: 0 8px;
+        border-radius: 4px;
+        background-color: var(--page);
+        font-size: 12px;
+        color: var(--muted);
+    }
+
+    .staged-group.splitting .split-line:active::after {
+        height: 4px;
+        background: var(--accent);
+    }
+}

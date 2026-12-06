@@ -1,0 +1,106 @@
+@media (max-width: 850px) {
+    .mobile-main {
+        position: relative;
+        flex: 1;
+        min-height: 0;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .mobile-panels {
+        flex: 1;
+        min-height: 0;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .mobile-panel {
+        flex: 1;
+        min-height: 0;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+    }
+
+    .tab-bar {
+        flex: none;
+        display: flex;
+        background-color: var(--panel);
+        border-top: 1px solid #000;
+    }
+
+    .tab-button {
+        flex: 1;
+        min-height: 56px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 2px;
+        border-radius: 0;
+        color: var(--muted);
+        font-size: 11px;
+    }
+
+    .tab-button.active,
+    .tab-button.active:hover:not(:disabled) {
+        color: var(--accent);
+        background: transparent;
+    }
+
+    .tab-icon {
+        position: relative;
+        display: flex;
+    }
+
+    .tab-icon svg {
+        width: 24px;
+        height: 24px;
+    }
+
+    .tab-badge {
+        position: absolute;
+        top: -6px;
+        left: 15px;
+        min-width: 18px;
+        height: 18px;
+        padding: 0 5px;
+        border-radius: 9px;
+        background-color: var(--accent);
+        color: var(--on-accent);
+        font-size: 11px;
+        font-weight: 700;
+        line-height: 18px;
+        text-align: center;
+    }
+
+    .mobile-toast {
+        position: absolute;
+        left: 12px;
+        right: 12px;
+        bottom: 68px;
+        z-index: 30;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 6px 6px 6px 14px;
+        border-radius: 10px;
+        background-color: var(--raised);
+        box-shadow: 0 6px 20px var(--shadow);
+        color: var(--text);
+        font-size: 14px;
+    }
+
+    .mobile-toast span {
+        flex: 1;
+    }
+
+    .mobile-toast button {
+        min-height: 40px;
+    }
+
+    .mobile-toast button:first-of-type {
+        color: var(--accent);
+        font-weight: 600;
+    }
+}

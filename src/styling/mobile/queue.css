@@ -1,0 +1,32 @@
+@media (max-width: 850px) {
+    .queue-sidebar-parent {
+        flex: 1;
+        min-height: 0;
+    }
+
+    .queue-sidebar-header,
+    .queue-sidebar-header:has(.queue-title-parent.closed) {
+        display: flex;
+        justify-content: flex-start;
+        padding: 12px 16px 4px;
+    }
+
+    .queue-sidebar-header .toggle-button {
+        display: none;
+    }
+
+    .queue-title-parent,
+    .queue-title-parent.closed {
+        display: block;
+        padding: 0;
+    }
+
+    .queue-sidebar,
+    .queue-sidebar.closed {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        min-height: 0;
+        overflow-y: auto;
+    }
+}

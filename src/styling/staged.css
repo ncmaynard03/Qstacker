@@ -1,0 +1,85 @@
+﻿.staged-view {
+    flex: 1 1 0;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.pending-view {
+    border-top: 1px solid var(--border);
+}
+
+.staged-empty {
+    padding: 8px 16px;
+    font-size: 14px;
+}
+
+.staged-actions {
+    flex: none;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    padding: 0 16px 8px;
+}
+
+.staged-list {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+}
+
+.staged-empty {
+    padding: 8px 16px;
+}
+
+.staged-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 4px 16px;
+}
+
+.staged-art {
+    width: 32px;
+    height: 32px;
+    border-radius: 4px;
+    flex-shrink: 0;
+}
+
+.staged-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.staged-text p {
+    font-size: 13px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.staged-sub {
+    color: var(--muted);
+}
+
+.row-action,
+.staged-remove {
+    flex-shrink: 0;
+    background: none;
+    border: none;
+    color: inherit;
+    cursor: pointer;
+    opacity: 0.5;
+}
+
+.row-action:hover:not(:disabled),
+.staged-remove:hover {
+    opacity: 1;
+}
+
+.row-action:disabled {
+    opacity: 0.2;
+    cursor: default;
+}

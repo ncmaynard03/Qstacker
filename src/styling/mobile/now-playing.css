@@ -1,0 +1,98 @@
+@media (max-width: 850px) {
+    .now-playing-bar {
+        grid-template-columns: 1fr;
+        row-gap: 6px;
+        min-height: 0;
+        padding: 8px 12px calc(8px + env(safe-area-inset-bottom));
+    }
+
+    .now-playing-left {
+        grid-column: 1;
+        justify-self: stretch;
+        cursor: pointer;
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    .now-playing-left:focus-visible {
+        outline: 2px solid var(--accent-border);
+        outline-offset: 2px;
+        border-radius: 6px;
+    }
+
+    .now-playing-text {
+        flex: 1;
+    }
+
+    .now-playing-chevron {
+        display: block;
+        flex: none;
+        padding: 0 4px;
+        color: var(--muted);
+    }
+
+    .album-art {
+        width: 44px;
+        height: 44px;
+        border-radius: 6px;
+    }
+
+    .now-playing-center {
+        grid-column: 1;
+        width: 100%;
+    }
+
+    .control-bar button {
+        width: 44px;
+        height: 44px;
+        margin: 0 8px;
+    }
+
+    .control-bar button svg {
+        width: 22px;
+        height: 22px;
+    }
+
+    .progress-bar-parent {
+        width: 100%;
+    }
+
+    .progress-bar-parent p {
+        font-size: 12px;
+    }
+
+    .progress-display-hit {
+        padding: 10px 0;
+    }
+
+    .now-playing-bar.compact {
+        grid-template-columns: 1fr auto;
+        column-gap: 8px;
+        padding-top: 6px;
+        padding-bottom: calc(6px + env(safe-area-inset-bottom));
+    }
+
+    .now-playing-bar.compact .now-playing-left {
+        min-width: 0;
+    }
+
+    .now-playing-bar.compact .album-art {
+        width: 40px;
+        height: 40px;
+    }
+
+    .now-playing-bar.compact .now-playing-center {
+        grid-column: 2;
+        grid-row: 1;
+        width: auto;
+    }
+
+    .now-playing-bar.compact .progress-bar-parent,
+    .now-playing-bar.compact .control-bar button[aria-label="Previous"],
+    .now-playing-bar.compact .control-bar button[aria-label="Next"] {
+        display: none;
+    }
+
+    .now-playing-bar.compact .control-bar button {
+        margin: 0;
+    }
+}

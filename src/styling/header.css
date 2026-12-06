@@ -1,0 +1,81 @@
+.header {
+    flex: none;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 0 16px;
+    background-color: var(--panel);
+    border-bottom: 1px solid #000;
+}
+
+.header-brand {
+    display: flex;
+    align-items: flex-end;
+    gap: 1px;
+    min-width: 0;
+    color: var(--text);
+    text-decoration: none;
+}
+
+.header-logo {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    filter: brightness(0) invert(1);
+}
+
+.header-name {
+    font-family: Constantia, Georgia, 'Times New Roman', serif;
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: 0.01em;
+    margin-bottom: 5px;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+}
+
+.header-user {
+    font-size: 14px;
+    color: var(--muted);
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    margin-right: 4px;
+}
+
+.header-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    line-height: 1.2;
+    color: var(--text);
+    text-decoration: none;
+    border-radius: 6px;
+    padding: 4px 8px;
+    transition: background-color 0.15s, color 0.15s;
+}
+
+.header-button:hover,
+.header-button.active {
+    background: var(--accent-bg);
+    color: var(--accent);
+}
+
+.header-button:focus-visible {
+    outline: 2px solid var(--accent-border);
+    outline-offset: 1px;
+}
+
+.header-button .svg-icon {
+    width: 18px;
+    height: 18px;
+}

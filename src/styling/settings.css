@@ -1,0 +1,91 @@
+.settings {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 32px 16px;
+}
+
+.settings-card {
+    max-width: 640px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.settings-card h1 {
+    margin: 0 0 20px;
+    font-size: 32px;
+    color: var(--text);
+}
+
+.settings-section h2 {
+    margin: 0 0 8px;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+}
+
+.settings-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    border-radius: 8px;
+    background-color: var(--panel);
+    color: var(--text);
+    text-decoration: none;
+    transition: background-color 0.15s;
+}
+
+.settings-row:hover {
+    background-color: var(--raised);
+}
+
+.settings-row:focus-visible {
+    outline: 2px solid var(--accent-border);
+    outline-offset: 1px;
+}
+
+.settings-row-text {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.settings-row-title {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.settings-row-detail {
+    font-family: var(--mono);
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.settings-row-chevron {
+    font-size: 22px;
+    color: var(--muted);
+}
+
+.settings-section + .settings-section {
+    margin-top: 24px;
+}
+
+.settings-row-button {
+    width: 100%;
+    border: none;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+
+.settings-danger {
+    color: var(--danger);
+}
+
+.settings-row-button .settings-row-detail {
+    font-family: inherit;
+}

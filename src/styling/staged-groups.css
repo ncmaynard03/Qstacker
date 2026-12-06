@@ -1,0 +1,210 @@
+﻿.staged-groups-wrap {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+}
+
+.staged-groups-wrap.dragging {
+    user-select: none;
+    cursor: grabbing;
+}
+
+.staged-toolbar {
+    display: flex;
+    gap: 6px;
+    padding: 4px 0;
+}
+
+.staged-toolbar button.active {
+    background: var(--accent-bg);
+    color: var(--accent);
+}
+
+.staged-groups {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+}
+
+.staged-group {
+    position: relative;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 4px;
+}
+
+.staged-group.is-dragging,
+.staged-track.is-dragging {
+    opacity: 0.4;
+}
+
+.staged-group-header {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 4px 4px;
+    font-size: 13px;
+}
+
+.staged-group-header button {
+    padding: 0 6px;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.staged-group-label {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.staged-group-count {
+    opacity: 0.6;
+    margin-right: 4px;
+}
+
+.staged-group-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.staged-track {
+    position: relative;
+}
+
+.drag-grip {
+    flex: none;
+    padding: 0 4px;
+    opacity: 0.6;
+    cursor: grab;
+    touch-action: none;
+    user-select: none;
+}
+
+.staged-track.drop-before::before,
+.staged-group.drop-split-before::before,
+.staged-group.group-drop-before::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: -2px;
+    height: 3px;
+    background: var(--accent);
+    border-radius: 2px;
+    z-index: 3;
+}
+
+.staged-group.drop-split-before::before,
+.staged-group.group-drop-before::before {
+    top: -6px;
+}
+
+.staged-group.drop-end::after,
+.staged-group.group-drop-after::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 2px;
+    height: 3px;
+    background: var(--accent);
+    border-radius: 2px;
+    z-index: 3;
+}
+
+.staged-group.group-drop-after::after {
+    bottom: -6px;
+}
+
+.staged-drop-zone {
+    flex: none;
+    padding: 12px;
+    text-align: center;
+    font-size: 12px;
+    opacity: 0.6;
+    border: 1px dashed var(--border);
+    border-radius: 6px;
+}
+
+.staged-drop-zone.active {
+    opacity: 1;
+    border-color: var(--accent);
+}
+
+.split-line {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -4px;
+    height: 8px;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.split-line::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 50%;
+    height: 2px;
+    transform: translateY(-50%);
+    background: var(--muted);
+}
+
+.split-line:hover::after {
+    height: 4px;
+    background: var(--accent);
+}
+
+.drag-ghost {
+    position: fixed;
+    z-index: 1000;
+    pointer-events: none;
+    max-width: 260px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    background: var(--raised);
+    font-size: 13px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.staged-group-header {
+    position: relative;
+}
+
+.group-more {
+    display: none;
+}
+
+.group-menu {
+    position: absolute;
+    top: 100%;
+    right: 4px;
+    z-index: 20;
+    display: flex;
+    flex-direction: column;
+    min-width: 220px;
+    padding: 4px;
+    border-radius: 8px;
+    background-color: var(--raised);
+    box-shadow: 0 6px 20px var(--shadow);
+}
+
+.staged-group-header .group-menu button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 44px;
+    padding: 0 12px;
+    font-size: 14px;
+    text-align: left;
+}

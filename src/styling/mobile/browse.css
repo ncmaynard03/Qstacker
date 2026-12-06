@@ -1,0 +1,112 @@
+@media (max-width: 850px) {
+    .browse-level {
+        flex: 1;
+        min-height: 0;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .playlist-sidebar-parent {
+        flex: 1;
+        min-height: 0;
+    }
+
+    .playlist-sidebar-header,
+    .playlist-sidebar-header:has(.playlist-title-parent.closed) {
+        display: flex;
+        justify-content: flex-start;
+        padding: 12px 16px 4px;
+    }
+
+    .playlist-sidebar-header .toggle-button {
+        display: none;
+    }
+
+    .playlist-title-parent,
+    .playlist-title-parent.closed {
+        display: block;
+        padding: 0;
+    }
+
+    .playlist-sidebar.closed {
+        display: flex;
+    }
+
+    .playlist-sidebar {
+        flex-direction: column;
+        flex: 1;
+        min-height: 0;
+        overflow-y: auto;
+    }
+
+    .playlist-track-container {
+        min-height: 56px;
+        max-height: none;
+        margin: 2px 8px;
+        padding: 4px 8px;
+    }
+
+    .browse-bar {
+        flex: none;
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        padding: 4px 8px;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .browse-bar h2 {
+        flex: 1;
+        min-width: 0;
+        margin: 0;
+        font-size: 18px;
+        font-weight: 600;
+        color: var(--text);
+        overflow: hidden;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+    }
+
+    .browse-back {
+        width: 44px;
+        height: 44px;
+        font-size: 30px;
+        line-height: 1;
+    }
+
+    .browse-rules {
+        flex: none;
+    }
+
+    .browse-rules .stacker .section-header {
+        display: none;
+    }
+
+    .browse-rules .stacker-body {
+        padding-top: 10px;
+    }
+
+    .browse-rules .stacker-row select {
+        max-width: 100%;
+    }
+
+    .items-header {
+        padding: 8px 12px;
+    }
+
+    .item-row {
+        min-height: 52px;
+        padding: 2px 4px 2px 12px;
+    }
+
+    .item-art {
+        width: 40px;
+        height: 40px;
+    }
+
+    .add-button {
+        width: 44px;
+        height: 44px;
+        opacity: 0.7;
+    }
+}
